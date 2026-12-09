@@ -1,0 +1,82 @@
+/* yuvalshemla.github.io: one small stylesheet, no build step. */
+
+:root {
+  --paper: #f7f7f4;   /* page background */
+  --ink: #23292d;     /* text */
+  --muted: #667077;   /* authors, venues */
+  --accent: #2f6b6e;  /* links */
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+
+.page {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 10vw, 6rem) 1.375rem 4rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 3rem 0 1rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 1.1em;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 0.06em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.contact {
+  font-size: 1rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.papers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.papers li {
+  margin: 0 0 1.5rem;
+}
+
+.papers .title {
+  display: block;
+  line-height: 1.4;
+}
+
+.papers .authors,
+.papers .venue {
+  display: block;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.5;
+}
